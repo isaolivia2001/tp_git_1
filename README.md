@@ -1,5 +1,10 @@
 # TP – Git Avancé
 
+
+## Notice 
+
+Il s'agit d'un fork sur ma machine locale.
+
 ## Lancement de l’application
 
 ### Prérequis
@@ -48,3 +53,4 @@ http://127.0.0.1:8000/docs
 ```
 
 Cette interface permet de consulter et tester les différents endpoints exposés par l’application.
+
